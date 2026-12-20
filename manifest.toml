@@ -4,7 +4,7 @@ id = "opengym"
 name = "openGym"
 description.en = "Gym and body-weight tracker with passkey login"
 
-version = "1.4.3~ynh4"
+version = "1.4.7~ynh1"
 
 maintainers = ["quartztester"]
 
@@ -43,8 +43,8 @@ ram.runtime = "300M"
 
 [resources]
     [resources.sources.main]
-    url = "https://github.com/DuarteSantos8/openGym/archive/refs/tags/v1.4.3.tar.gz"
-    sha256 = "5e1d265352fa7b33e8fa984ba8fda9dabdec38a8c21dafa11086ea47cec077d6"
+    url = "https://github.com/DuarteSantos8/openGym/archive/refs/tags/v1.4.7.tar.gz"
+    sha256 = "d96ad7d54d2e6dcd82e6fbd5fbad8f01299fc14f8786374c690c176a64000fb4"
     autoupdate.strategy = "latest_github_tag"
 
     [resources.system_user]
