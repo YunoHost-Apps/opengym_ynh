@@ -45,6 +45,7 @@ ram.runtime = "300M"
     [resources.sources.main]
     url = "https://github.com/DuarteSantos8/openGym/archive/refs/tags/v1.4.3.tar.gz"
     sha256 = "5e1d265352fa7b33e8fa984ba8fda9dabdec38a8c21dafa11086ea47cec077d6"
+    autoupdate.strategy = "latest_github_tag"
 
     [resources.system_user]
 
